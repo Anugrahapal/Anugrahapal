@@ -1,16 +1,58 @@
-## Hi there 👋
+# Hi there 👋, I'm Anugrah Narayan Pal
 
-<!--
-**Anugrahapal/Anugrahapal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 About Me
 
-Here are some ideas to get you started:
+🎓 B.Tech Computer Science Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🐍 Python & Django Developer
+
+🌐 Aspiring Full-Stack Developer
+
+🤖 Learning Artificial Intelligence & Machine Learning
+
+💻 Passionate about Backend Development and Problem Solving.
+
+---
+
+## 🛠️ Skills
+
+- Python
+- Django
+- HTML
+- CSS
+- JavaScript (Basic)
+- SQL
+- Git & GitHub
+- VS Code
+
+---
+
+## 🌱 Currently Learning
+
+- Django REST Framework
+- Full-Stack Development
+- Artificial Intelligence
+- Machine Learning
+- Data Structures & Algorithms
+
+---
+
+## 🚀 Projects
+
+- 📌 Python Programs
+- 🌐 Django Web Applications (Coming Soon)
+
+---
+
+## 📫 Connect with Me
+
+📧 Email: anugrahspc2000@gmail.com
+
+💼 LinkedIn:
+www.linkedin.com/in/anugrah-narayan-pal-306215420/
+
+📍 Uttar Pradesh, India
+
+---
+
+⭐ Thanks for visiting my profile!
