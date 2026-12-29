@@ -24,7 +24,6 @@
 - SQL
 - Git & GitHub
 - VS Code
-- Django
 - Bootstrap
 
 ---
